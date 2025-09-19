@@ -10,3 +10,10 @@ import { RouterOutlet } from '@angular/router';
 export class App {
   protected readonly title = signal('PrvyProjekts');
 }
+export class App {
+  description: string;
+
+  constructor() {
+    this.description = 'Quest Overflow';
+  }
+}
